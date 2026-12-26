@@ -1,21 +1,21 @@
-/* TONE Offline-First PWA Service Worker (tone-pwa-dc6d4455e5) */
-const CACHE_NAME = "tone-pwa-dc6d4455e5";
+/* TONE Offline-First PWA Service Worker (tone-pwa-1b3ed0c03f) */
+const CACHE_NAME = "tone-pwa-1b3ed0c03f";
 const PRECACHE_URLS = [
   "./",
   "./apple-touch-icon.png",
-  "./art/aura_berries.jpg",
-  "./art/aura_citrus.jpg",
-  "./art/aura_dessert.jpg",
-  "./art/aura_drinks.jpg",
-  "./art/aura_fruits.jpg",
-  "./art/aura_herbs_tea.jpg",
-  "./art/aura_tropical.jpg",
+  "./art/aura_berries.png",
+  "./art/aura_citrus.png",
+  "./art/aura_dessert.png",
+  "./art/aura_drinks.png",
+  "./art/aura_fruits.png",
+  "./art/aura_herbs_tea.png",
+  "./art/aura_tropical.png",
   "./assets/font-1-C627f1f8.woff2",
   "./assets/font-2-D5afBTBx.woff2",
   "./assets/font-7-DayYxulF.woff2",
   "./assets/font-8-Dun_Rd-l.woff2",
-  "./assets/index-CTCxRjqi.css",
-  "./assets/index-dTx74-4T.js",
+  "./assets/index-DPSANdsP.js",
+  "./assets/index-Ds7RU60a.css",
   "./icon-192.png",
   "./icon-512-maskable.png",
   "./icon-512.png",
