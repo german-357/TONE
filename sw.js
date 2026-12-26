@@ -1,5 +1,5 @@
-/* TONE Offline-First PWA Service Worker (tone-pwa-698d159ef5) */
-const CACHE_NAME = "tone-pwa-698d159ef5";
+/* TONE Offline-First PWA Service Worker (tone-pwa-9217ba07c0) */
+const CACHE_NAME = "tone-pwa-9217ba07c0";
 const PRECACHE_URLS = [
   "./",
   "./apple-touch-icon.png",
@@ -15,8 +15,8 @@ const PRECACHE_URLS = [
   "./assets/font-2-D5afBTBx.woff2",
   "./assets/font-7-DayYxulF.woff2",
   "./assets/font-8-Dun_Rd-l.woff2",
-  "./assets/index-Dtshu8b8.js",
-  "./assets/index-zsSJiorT.css",
+  "./assets/index-BmkSZGDd.css",
+  "./assets/index-CPgBsopp.js",
   "./assets/vendor-OvykDt2j.js",
   "./icon-192.png",
   "./icon-512-maskable.png",
